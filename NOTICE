@@ -1,0 +1,13 @@
+This implementation uses the odd-roots arithmetic from
+https://github.com/abhijithneilabraham/fherma-polymul
+at f2c5f26adff384f5c38fd4d47d2a9cea13a53ed0, by Abhijith Neil Abraham.
+The upstream MIT license is included in LICENSE.
+
+The ByteCRT-derived components are licensed under Apache-2.0; see
+THIRD_PARTY_LICENSE and the SPDX headers. ByteCRT source:
+https://github.com/blucca/fherma-bytecrt at
+5b54ca3e8d8a3c112cefffb12bb91ccfc1a3bbe0.
+
+Changes: the split-input stride in warp-encode.cuh, the device-buffer
+lifetimes, the graph assembly, and the bounded host transfer staging in
+solve.cu. The FHERMA-generated C++ harness is used without modification.
